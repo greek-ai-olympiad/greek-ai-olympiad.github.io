@@ -1,0 +1,1 @@
+const e="/assets/items-DDhFHj2Y.json",t=Object.freeze(Object.defineProperty({__proto__:null,default:e},Symbol.toStringTag,{value:"Module"})),o="/assets/tosodouliko-C82LX2Hn.onnx",s=Object.freeze(Object.defineProperty({__proto__:null,default:o},Symbol.toStringTag,{value:"Module"}));export{t as a,e as i,o as m,s as t};
