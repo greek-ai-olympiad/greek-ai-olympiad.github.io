@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 116" role="img" aria-label="ΕΠΥ">
+  <!-- The ΕΠΥ logo, redrawn sharp from the original; same navy and proportions -->
+  <rect width="232" height="116" fill="#3a4283"/>
+  <g fill="#fff">
+    <!-- Ε -->
+    <rect x="15" y="18" width="20" height="80"/>
+    <rect x="45" y="18" width="20" height="13"/>
+    <rect x="45" y="51.5" width="20" height="13"/>
+    <rect x="45" y="85" width="20" height="13"/>
+    <!-- Π -->
+    <rect x="83" y="18" width="58" height="13"/>
+    <rect x="83" y="40" width="24" height="58"/>
+    <rect x="117" y="40" width="24" height="58"/>
+    <!-- Υ -->
+    <rect x="159" y="18" width="24" height="57"/>
+    <rect x="193" y="18" width="24" height="57"/>
+    <rect x="159" y="85" width="58" height="13"/>
+  </g>
+</svg>
